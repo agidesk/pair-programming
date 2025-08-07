@@ -1,0 +1,10 @@
+{
+  "name": "@agidesk/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and database logic for the task manager",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3"
+  }
+}
