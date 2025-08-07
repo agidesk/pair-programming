@@ -9,7 +9,6 @@ pair-programming/
 ├── server/
 │   ├── express/          # Express.js API server
 │   ├── fastify/          # Fastify API server
-│   └── nestjs/           # NestJS API server
 ├── client/
 │   ├── react/            # React frontend application
 │   ├── vue/              # Vue.js frontend application
@@ -31,7 +30,6 @@ pnpm install
 # Install server dependencies (choose one)
 cd server/express && pnpm install   # Express server
 cd server/fastify && pnpm install   # Fastify server
-cd server/nestjs && pnpm install    # NestJS server
 
 # Install client dependencies (choose one)
 cd client/react && pnpm install     # React client
@@ -51,9 +49,6 @@ cd server/express && pnpm dev
 
 # Fastify server (port 3002)  
 cd server/fastify && pnpm dev
-
-# NestJS server (port 3003)
-cd server/nestjs && pnpm dev
 
 ```
 
@@ -78,7 +73,6 @@ Clients run on:
 - **Backend**: Three server implementations with identical APIs:
   - **Express** (port 3001) - Traditional Node.js framework
   - **Fastify** (port 3002) - High-performance alternative  
-  - **NestJS** (port 3003) - Enterprise-grade framework
 - **API Endpoints**: GET `/api/tasks`, GET `/api/tasks/:id`, POST `/api/tasks`
 - **Frontend**: Three client implementations with identical functionality:
   - **React** (port 3000) - React 18 with Vite and React Router

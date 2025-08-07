@@ -175,7 +175,7 @@ export default defineConfig({
 This Vue client is part of a monorepo that includes:
 
 - **Shared Types** (`@agidesk/shared`) - Common TypeScript interfaces
-- **Multiple Backends** - Express, Fastify, NestJS servers
+- **Multiple Backends** - Express, Fastify servers
 
 ## 📝 Development Notes
 
