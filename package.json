@@ -1,0 +1,19 @@
+{
+  "name": "agidesk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:server:express": "pnpm --filter @agidesk/server/express dev",
+    "dev:server:fastify": "pnpm --filter @agidesk/server/fastify dev",
+    "dev:client:react": "pnpm --filter @agidesk/client/react dev",
+    "dev:client:vue": "pnpm --filter @agidesk/client/vue dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lowdb": "^7.0.1"
+  },
+  "devDependencies": {}
+}
