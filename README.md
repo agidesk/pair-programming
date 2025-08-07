@@ -13,7 +13,6 @@ pair-programming/
 ├── client/
 │   ├── react/            # React frontend application
 │   ├── vue/              # Vue.js frontend application
-│   └── angular/          # Angular frontend application
 └── packages/
     └── shared/           # Shared types and database logic
 ```
@@ -37,7 +36,6 @@ cd server/nestjs && pnpm install    # NestJS server
 # Install client dependencies (choose one)
 cd client/react && pnpm install     # React client
 cd client/vue && pnpm install       # Vue client  
-cd client/angular && pnpm install   # Angular client
 
 # Install shared package dependencies
 cd packages/shared && pnpm install
@@ -67,13 +65,10 @@ cd client/react && pnpm dev
 # Vue client (port 3100)
 cd client/vue && pnpm dev
 
-# Angular client (port 3200)
-cd client/angular && pnpm dev
 ```
 Clients run on:
 - React: `http://localhost:3000`
 - Vue: `http://localhost:3100`  
-- Angular: `http://localhost:3200`
 
 > **Note:** Each client has proxy configuration to connect to the API servers. All clients are compatible with all server implementations.
 
@@ -88,7 +83,6 @@ Clients run on:
 - **Frontend**: Three client implementations with identical functionality:
   - **React** (port 3000) - React 18 with Vite and React Router
   - **Vue** (port 3100) - Vue 3 with Composition API and Vue Router
-  - **Angular** (port 3200) - Angular 17 with standalone components
 - **Pages**: `/tasks` page displaying tasks from API, `/tasks/create` page with form
 - **Navigation**: Button on tasks page redirecting to create page
 - **UI Components**: Reusable `Button` and `Card` components in all frameworks
